@@ -1,6 +1,8 @@
 # Prepare an implementation handoff
 
-Use the prompt below in the **operator's context** when preparing a new implementation assignment or a substantive correction. Start from the room's agreed spec and current records. Send the engineer only the resulting task-specific instruction. For a routine continuation, send the actual delta or `Continue.` through the recorded backend. Exact-spec review has its own read-only procedure.
+This is the standard preparation for implementation handoffs on both Project Room backends. The operator applies it automatically for a new assignment or substantive correction, including after a resume. Use the checks that bear on the task. For a small change, the affected behavior and the check that proves it can fit in one sentence.
+
+Start from the room's agreed spec and current records. Send the engineer only the resulting task-specific instruction. Routine continuations use the actual delta or `Continue.` through the recorded backend. Planning and exact-spec review follow their existing procedures. The text below can also be copied into a standalone operator chat.
 
 ```text
 Prepare the next authorized implementation handoff for [outcome or finding].

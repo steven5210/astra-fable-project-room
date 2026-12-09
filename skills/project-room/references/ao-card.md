@@ -148,7 +148,7 @@ outcome audit and resume.
 
 ## 3. Handoff and implementation
 
-For a new connected assignment, the operator can use the [implementation handoff prompt](implementation-handoff.md) to identify the production path, worker ownership and decisive test before composing the instruction.
+Prepare each authorized implementation assignment with the [implementation handoff guide](implementation-handoff.md). Apply it locally when composing the instruction, including the first new assignment after a resume.
 
 `ao_room_handoff` with the bound engineer worktree. Send purpose `implementation`
 once for that handoff. The message is only the actual instruction; never repeat
@@ -183,6 +183,8 @@ Enhancement proposals →
 Delegate ledger or routing refusal → [usage, context and delegates](ao.md#usage-context-and-delegates).
 
 ## 4. Correction
+
+For a substantive correction, use the [same handoff guide](implementation-handoff.md) to identify the affected behavior and the proof needed from the engineer.
 
 For a confirmed completed turn only, send purpose `correction`. The message is
 exactly the new instruction, or `Continue.` when there is nothing else. The
