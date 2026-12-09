@@ -33,6 +33,8 @@ Prepare grounded task context and evidence before exact-spec review so Fable can
 
 For an existing AO engineer session, author a routine continuation as only `Continue.` or the actual new instruction. Do not manually repeat the old specification, requirement references, routing policy, gates or summaries. Send actual requirement changes by themselves, preserving the supported exact-revision agreement process. Keep verification metadata in controller state and address a concrete context gap only when encountered. The controller sends the full spec and required workflow information once, then delivers only the caller's bytes for routine continuations. Older sessions receive genuinely undelivered workflow parts once. Actual spec revisions arrive as changes only, with new agreement information; existing request text and receipts remain unchanged. New delegates still need suitable self-contained task inputs.
 
+When preparing a new implementation assignment on either backend, use the [implementation handoff prompt](references/implementation-handoff.md) if the task spans multiple components, workers or proofs.
+
 ## Legacy workflow
 
 For an existing legacy `room_*` room, or when the user has not selected AO, read and follow [the legacy workflow](references/legacy.md). It holds Astra's full legacy role, review loop, handoff, recovery and progress rules.

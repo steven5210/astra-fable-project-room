@@ -148,6 +148,8 @@ outcome audit and resume.
 
 ## 3. Handoff and implementation
 
+For a new connected assignment, the operator can use the [implementation handoff prompt](implementation-handoff.md) to identify the production path, worker ownership and decisive test before composing the instruction.
+
 `ao_room_handoff` with the bound engineer worktree. Send purpose `implementation`
 once for that handoff. The message is only the actual instruction; never repeat
 the spec, policy, gates or summaries. Sync to terminal. The final report needs
