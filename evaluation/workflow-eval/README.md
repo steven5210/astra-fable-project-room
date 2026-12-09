@@ -8,6 +8,8 @@ Status: prepared, not executed. Nothing in this package touches a live room, Han
 
 ## Method
 
+The [post-release audit for issue #231](audit/231-findings.md) maps field failures to existing controller checks and the operator's implementation handoff prompt.
+
 The method follows the Harness² separation of concerns as input, not as a dependency: keep the model fixed, change exactly one
 harness component, probe the change on identical tasks, and keep the judge outside the optimization loop
 ([google-research/harness2](https://github.com/google-research/harness2)). The package does not adopt the Harness² runner. Its
